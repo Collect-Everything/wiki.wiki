@@ -1,4 +1,4 @@
-# My menu
+# Collect&verything
 * [Home][home]
 * Code partagé - Package
   * [Code partagé entre les gateways et les services back][SharedCode]
