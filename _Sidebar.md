@@ -1,8 +1,8 @@
 # Collect&verything
 * [Home][home]
-* Code partagé - Package
-  * [Code partagé entre les gateways et les services back][SharedCode]
-  * [Code partagé entre les services back][ServerCore]
+* Code partagé - Packages
+  * [SharedCore - Code partagé entre applications back et front][SharedCode]
+  * [ServerCore - Code partagé entre les services/gateways back][ServerCore]
   * [Logger][Logger]
   * [Sequelize][Sequelize]
 
