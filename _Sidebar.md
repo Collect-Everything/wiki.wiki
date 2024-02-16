@@ -16,6 +16,14 @@
     * [Gateway pour le site vitrine][ShowcaseGateway]
     * [Gateway pour les boutiques][ShopGateway]
   * Services
+    * [Service des administrateurs][AdminService]
+    * [Service des entreprises clientes][CompaniesService]
+    * [Service de facturation des entreprises][CompanyInvoicesService]
+    * [Service des utilisateurs entreprise][CompanyUsersService]
+    * [Service des produits][ProductsService]
+    * [Service des clients de l'entreprise][CompanyCustomersService]
+    * [Service de facturation des clients de l'entreprise][CompanyCustomerInvoicesService]
+    * [Service des commandes][CompanyCustomerOrdersService]
 
 
 
@@ -33,3 +41,12 @@
 [AdminGateway]: https://github.com/Collect-Everything/wiki/wiki/AdminGateway
 [ShowcaseGateway]: https://github.com/Collect-Everything/wiki/wiki/ShowcaseGateway
 [ShopGateway]: https://github.com/Collect-Everything/wiki/wiki/ShopGateway
+
+[AdminService]: https://github.com/Collect-Everything/wiki/wiki/AdminService
+[CompaniesService]: https://github.com/Collect-Everything/wiki/wiki/CompaniesService
+[CompanyInvoicesService]: https://github.com/Collect-Everything/wiki/wiki/CompanyInvoicesService
+[CompanyUsersService]: https://github.com/Collect-Everything/wiki/wiki/CompanyUsersService
+[ProductsService]: https://github.com/Collect-Everything/wiki/wiki/ProductsService
+[CompanyCustomersService]: https://github.com/Collect-Everything/wiki/wiki/CompanyCustomersService
+[CompanyCustomerInvoicesService]: https://github.com/Collect-Everything/wiki/wiki/CompanyCustomerInvoicesService
+[CompanyCustomerOrdersService]: https://github.com/Collect-Everything/wiki/wiki/CompanyCustomerOrdersService
