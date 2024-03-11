@@ -1,4 +1,4 @@
-Service des produits et des catégories
+Service de CRUD pour les entités produits et catégories
 
 # Produits
 ## Admin Gateway
