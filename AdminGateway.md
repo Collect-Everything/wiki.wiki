@@ -2,10 +2,10 @@
 
 La liste des routes accessible dans la gateway des administrateurs se situe dans le fichier `admin-gateway/src/lib.router.ts`.
 
-Il existe deux types de routes : 
-- le premier type `baseApiRouter.use("/admins", adminsRouter);` comprend deux paramètres, la route vers laquelle rediriger et le router qui va se charger de cette redirection.
-- le second type `baseApiRouter.use("/company-users", [isLogged], companyUsersRouter);` comprend trois paramètres, dont la fonction isLogged qui va regarder si l'appel dispose d'un token valide pour pouvoir ensuite accéder au service.
+On ajoute des routes avec la commande :
+`baseApiRouter.use("/companies", [], companiesRouter);` 
 
+Cette commande comprend trois paramètres, la route vers laquelle rediriger, un tableau de middleware (peut être vide sinon inclure la fonction isLogged qui va vérifier si la requête comprend un token valide) ainsi que le router qui va se charger de cette redirection.
 
 # Features
 
