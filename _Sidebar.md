@@ -39,6 +39,7 @@
 [ShowcaseFront]: https://github.com/Collect-Everything/wiki/wiki/ShowcaseFront
 [ShopFront]: https://github.com/Collect-Everything/wiki/wiki/ShopFront
 
+[Swagger Gateways]: https://github.com/Collect-Everything/wiki/wiki/SwaggerGateways
 [AdminGateway]: https://github.com/Collect-Everything/wiki/wiki/AdminGateway
 [ShowcaseGateway]: https://github.com/Collect-Everything/wiki/wiki/ShowcaseGateway
 [ShopGateway]: https://github.com/Collect-Everything/wiki/wiki/ShopGateway
