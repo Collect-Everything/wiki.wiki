@@ -1,9 +1,9 @@
 Plusieurs swagger, un par gateway, ont été créé. Ces Swagger permettent de voir l'ensemble des routes qu'il est possible d'appeler, ainsi que les paramètres nécessaire.
 
 ## Accéder aux Swaggers :
-- Admin : localhost:3100/api-docs
-- Showcase : localhost:3101/api-docs
-- Store : localhost:3102/api-docs
+- Admin : [localhost:3100/api-docs](localhost:3100/api-docs)
+- Showcase : [localhost:3101/api-docs](localhost:3101/api-docs)
+- Store : [localhost:3102/api-docs](localhost:3102/api-docs)
 
 ## Ajouter des routes au swagger
 Dans la gateway où vous souhaiter ajouter de la documentation, placé vous dans le dossier `src/feature/{entités}/{entités}.controller.ts`.
