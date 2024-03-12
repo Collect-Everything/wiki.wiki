@@ -12,6 +12,7 @@
     * [Front pour le site vitrine][ShowcaseFront]
     * [Front pour les boutiques][ShopFront]
   * Gateways
+    * [Swagger Gateways][SwaggerGateways]
     * [Gateway pour les admins][AdminGateway]
     * [Gateway pour le site vitrine][ShowcaseGateway]
     * [Gateway pour les boutiques][ShopGateway]
