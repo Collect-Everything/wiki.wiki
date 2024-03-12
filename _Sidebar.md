@@ -6,6 +6,9 @@
   * [Logger][Logger]
   * [Sequelize][Sequelize]
 
+* Base de données
+  * [Initialiser la Base de données][InitializationDB]
+
 * MicroServices
   * Front
     * [Front pour les admins][AdminFront]
@@ -34,6 +37,8 @@
 [ServerCore]: https://github.com/Collect-Everything/wiki/wiki/ServerCore
 [Logger]: https://github.com/Collect-Everything/wiki/wiki/Logger
 [Sequelize]: https://github.com/Collect-Everything/wiki/wiki/Sequelize
+
+[InitializationDB]: https://github.com/Collect-Everything/wiki/wiki/InitializationDB
 
 [AdminFront]: https://github.com/Collect-Everything/wiki/wiki/AdminFront
 [ShowcaseFront]: https://github.com/Collect-Everything/wiki/wiki/ShowcaseFront
