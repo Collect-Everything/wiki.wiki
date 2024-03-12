@@ -10,6 +10,8 @@ Dans la gateway où vous souhaiter ajouter de la documentation, placé vous dans
 
 Puis au dessus de chaque méthode, en commentaire et en respectant la documentation de Swagger OpenApi 3 (https://swagger.io/docs/specification/about/).
 
+Pour voir un tutoriel sur la mise en place de swagger-jsdoc et swagger-ui-express : [https://dev.to/kabartolo/how-to-document-an-express-api-with-swagger-ui-and-jsdoc-50do](https://dev.to/kabartolo/how-to-document-an-express-api-with-swagger-ui-and-jsdoc-50do)
+
 Exemple de documentation :
 ```ts
   /**
