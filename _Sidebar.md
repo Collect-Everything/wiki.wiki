@@ -8,8 +8,6 @@
 
 * Base de données
   * [Initialiser la Base de données][InitializationDB]
-  * [Créer une nouvelle migration][NewMigrationDB]
-
 
 * MicroServices
   * Front
