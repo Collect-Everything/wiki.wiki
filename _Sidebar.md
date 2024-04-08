@@ -40,6 +40,7 @@
 [Sequelize]: https://github.com/Collect-Everything/wiki/wiki/Sequelize
 
 [InitializationDB]: https://github.com/Collect-Everything/wiki/wiki/InitializationDB
+[MigrationDB]: https://github.com/Collect-Everything/wiki/wiki/MigrationDB
 
 [AdminFront]: https://github.com/Collect-Everything/wiki/wiki/AdminFront
 [ShowcaseFront]: https://github.com/Collect-Everything/wiki/wiki/ShowcaseFront
